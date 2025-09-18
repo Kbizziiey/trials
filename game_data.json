@@ -1,0 +1,58 @@
+{
+    "rooms": {
+      "Library": {
+        "description": "You are in the Restricted Section of the Hogwarts Library. The smell of old parchment fills the air. A dusty book glows faintly on a nearby shelf.",
+        "exits": {
+          "north": "Potion Storeroom"
+        },
+        "items": ["glowing book"]
+      },
+      "Potion Storeroom": {
+        "description": "Shelves of dusty bottles line the stone walls. A cauldron still steams in the corner.",
+        "exits": {
+          "south": "Library",
+          "east": "Ravenclaw Chamber",
+          "west": "Mirror Hallway"
+        },
+        "items": ["truth serum", "silver ladle"]
+      },
+      "Ravenclaw Chamber": {
+        "description": "A tall bronze door asks a riddle before you may enter. The room beyond is circular with blue silks and a pedestal in the center.",
+        "exits": {
+          "west": "Potion Storeroom"
+        },
+        "items": ["Diadem of Wit"]
+      },
+      "Mirror Hallway": {
+        "description": "Enchanted mirrors reflect hundreds of versions of yourself, some looking back with knowing eyes.",
+        "exits": {
+          "east": "Potion Storeroom",
+          "north": "Hufflepuff Garden"
+        },
+        "items": []
+      },
+      "Hufflepuff Garden": {
+        "description": "You step into a lush underground greenhouse. Glowing plants sway gently, and a small creature watches you from behind a flowerpot.",
+        "exits": {
+          "south": "Mirror Hallway",
+          "east": "Gryffindor Arena"
+        },
+        "items": ["Medallion of Loyalty"]
+      },
+      "Gryffindor Arena": {
+        "description": "Torches flare as you enter a circular stone arena. A voice calls out: 'Only the brave may continue!'",
+        "exits": {
+          "west": "Hufflepuff Garden",
+          "north": "Room of Secrets"
+        },
+        "items": ["Heart of Courage"]
+      },
+      "Room of Secrets": {
+        "description": "Massive stone doors with three carved slots: a diadem, a medallion, and a heart. This is the final trial.",
+        "exits": {
+          "south": "Gryffindor Arena"
+        },
+        "items": []
+      }
+    }
+  }

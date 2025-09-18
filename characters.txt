@@ -1,0 +1,5 @@
+Harry,Gryffindor,Courage,Impulsiveness
+Hermione,Gryffindor,Intelligence,Overthinking
+Draco,Slytherin,Cunning,Arrogance
+Luna,Ravenclaw,Creativity,Daydreaming
+Cedric,Hufflepuff,Loyalty,Self-doubt
